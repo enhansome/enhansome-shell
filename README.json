@@ -15,11 +15,11 @@
             "id": 186024298,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-28T18:30:55Z",
-            "open_issues": 681,
+            "last_commit": "2026-11-29T21:56:58Z",
+            "open_issues": 686,
             "owner": "nushell",
             "repo": "nushell",
-            "stars": 41159,
+            "stars": 41183,
             "topics": [
               "nushell",
               "rust",
@@ -184,7 +184,7 @@
             "open_issues": 15,
             "owner": "ibara",
             "repo": "oksh",
-            "stars": 465,
+            "stars": 466,
             "topics": [
               "bsd",
               "c",
@@ -214,7 +214,7 @@
             "open_issues": 13,
             "owner": "rakitzis",
             "repo": "rc",
-            "stars": 331,
+            "stars": 332,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:18.242Z"
@@ -334,10 +334,10 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-11-24T12:49:22Z",
-            "open_issues": 341,
+            "open_issues": 342,
             "owner": "junegunn",
             "repo": "fzf",
-            "stars": 84552,
+            "stars": 84648,
             "topics": [
               "bash",
               "cli",
@@ -366,10 +366,10 @@
             "language": "Rust",
             "license": "Unlicense",
             "last_commit": "2026-11-24T14:57:01Z",
-            "open_issues": 84,
+            "open_issues": 85,
             "owner": "BurntSushi",
             "repo": "ripgrep",
-            "stars": 70432,
+            "stars": 70537,
             "topics": [
               "cli",
               "command-line",
@@ -398,10 +398,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T05:36:44Z",
-            "open_issues": 202,
+            "open_issues": 201,
             "owner": "sharkdp",
             "repo": "fd",
-            "stars": 45264,
+            "stars": 45289,
             "topics": [
               "cli",
               "command-line",
@@ -460,7 +460,7 @@
             "open_issues": 1,
             "owner": "jarun",
             "repo": "nnn",
-            "stars": 22152,
+            "stars": 22155,
             "topics": [
               "android",
               "batch-rename",
@@ -530,7 +530,7 @@
             "open_issues": 131,
             "owner": "denisidoro",
             "repo": "navi",
-            "stars": 17904,
+            "stars": 17906,
             "topics": [
               "bash",
               "cheatsheets",
@@ -591,7 +591,7 @@
             "open_issues": 291,
             "owner": "lra",
             "repo": "mackup",
-            "stars": 15360,
+            "stars": 15361,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:18.242Z"
@@ -612,7 +612,7 @@
             "open_issues": 103,
             "owner": "Canop",
             "repo": "broot",
-            "stars": 13231,
+            "stars": 13236,
             "topics": [
               "balanced-bfs-descent",
               "command-line",
@@ -640,7 +640,7 @@
             "open_issues": 76,
             "owner": "gokcehan",
             "repo": "lf",
-            "stars": 9607,
+            "stars": 9610,
             "topics": [
               "file-manager",
               "terminal"
@@ -850,7 +850,7 @@
             "open_issues": 26,
             "owner": "meta",
             "repo": "PathPicker",
-            "stars": 5238,
+            "stars": 5239,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:18.242Z"
@@ -905,7 +905,7 @@
             "open_issues": 183,
             "owner": "dvorka",
             "repo": "hstr",
-            "stars": 4469,
+            "stars": 4470,
             "topics": [
               "bash",
               "c",
@@ -978,16 +978,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "A simple command line notebook",
+            "description": "A shared memory for you and your agents",
             "homepage": "https://www.getdnote.com",
             "id": 86756976,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T22:54:02Z",
-            "open_issues": 33,
+            "last_commit": "2026-11-29T22:28:47Z",
+            "open_issues": 32,
             "owner": "dnote",
             "repo": "dnote",
-            "stars": 3100,
+            "stars": 3102,
             "topics": [
               "agentic-coding",
               "claude",
@@ -2148,7 +2148,7 @@
             "open_issues": 473,
             "owner": "nvbn",
             "repo": "thefuck",
-            "stars": 97974,
+            "stars": 98001,
             "topics": [
               "python",
               "shell"
@@ -2172,7 +2172,7 @@
             "open_issues": 164,
             "owner": "BurntSushi",
             "repo": "xsv",
-            "stars": 10791,
+            "stars": 10799,
             "topics": [
               "cli",
               "command-line",
@@ -2194,11 +2194,11 @@
             "id": 83678416,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-28T22:43:16Z",
+            "last_commit": "2026-11-29T22:18:07Z",
             "open_issues": 0,
             "owner": "xo",
             "repo": "usql",
-            "stars": 10182,
+            "stars": 10183,
             "topics": [
               "command-line",
               "database",
@@ -2449,7 +2449,7 @@
             "language": "Roff",
             "license": null,
             "last_commit": "2019-07-08T18:58:50Z",
-            "open_issues": 16,
+            "open_issues": 17,
             "owner": "rupa",
             "repo": "v",
             "stars": 458,
@@ -2567,11 +2567,11 @@
                 "id": 245166720,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-25T22:20:39Z",
-                "open_issues": 165,
+                "last_commit": "2026-11-29T09:36:07Z",
+                "open_issues": 168,
                 "owner": "ajeetdsouza",
                 "repo": "zoxide",
-                "stars": 40835,
+                "stars": 40862,
                 "topics": [
                   "autojump",
                   "bash",
@@ -2613,7 +2613,7 @@
                 "open_issues": 108,
                 "owner": "rupa",
                 "repo": "z",
-                "stars": 17076,
+                "stars": 17078,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:11:18.242Z"
@@ -2660,7 +2660,7 @@
                 "open_issues": 75,
                 "owner": "skywind3000",
                 "repo": "z.lua",
-                "stars": 3148,
+                "stars": 3147,
                 "topics": [
                   "autojump",
                   "bash",
@@ -2968,7 +2968,7 @@
             "open_issues": 154,
             "owner": "romkatv",
             "repo": "powerlevel10k",
-            "stars": 55403,
+            "stars": 55406,
             "topics": [
               "zsh"
             ]
@@ -2991,7 +2991,7 @@
             "open_issues": 7,
             "owner": "Gogh-Co",
             "repo": "Gogh",
-            "stars": 10367,
+            "stars": 10368,
             "topics": [
               "bash",
               "color-scheme",
@@ -3235,7 +3235,7 @@
             "open_issues": 16,
             "owner": "riobard",
             "repo": "bash-powerline",
-            "stars": 906,
+            "stars": 905,
             "topics": [
               "bash",
               "powerline",
@@ -3455,7 +3455,7 @@
             "open_issues": 176,
             "owner": "casey",
             "repo": "just",
-            "stars": 36901,
+            "stars": 36920,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:18.242Z"
@@ -3472,11 +3472,11 @@
             "id": 10567197,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-28T22:37:17Z",
-            "open_issues": 25,
+            "last_commit": "2026-11-29T17:27:39Z",
+            "open_issues": 22,
             "owner": "dokku",
             "repo": "dokku",
-            "stars": 32239,
+            "stars": 32243,
             "topics": [
               "buildpack",
               "containers",
@@ -3509,7 +3509,7 @@
             "open_issues": 26,
             "owner": "AlDanial",
             "repo": "cloc",
-            "stars": 23694,
+            "stars": 23698,
             "topics": [
               "cloc",
               "count-lines",
@@ -3534,7 +3534,7 @@
             "open_issues": 294,
             "owner": "mislav",
             "repo": "hub",
-            "stars": 22957,
+            "stars": 22958,
             "topics": [
               "git",
               "github-api",
@@ -3558,10 +3558,10 @@
             "language": "Shell",
             "license": "MIT",
             "last_commit": "2026-11-26T08:04:52Z",
-            "open_issues": 93,
+            "open_issues": 94,
             "owner": "tj",
             "repo": "git-extras",
-            "stars": 18136,
+            "stars": 18135,
             "topics": [
               "git"
             ]
@@ -3584,7 +3584,7 @@
             "open_issues": 15,
             "owner": "p8952",
             "repo": "bocker",
-            "stars": 12721,
+            "stars": 12723,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:18.242Z"
@@ -3697,7 +3697,7 @@
             "open_issues": 24,
             "owner": "shobrook",
             "repo": "rebound",
-            "stars": 4107,
+            "stars": 4106,
             "topics": [
               "command-line-interface",
               "command-line-tool",
@@ -3746,7 +3746,7 @@
             "open_issues": 52,
             "owner": "paulirish",
             "repo": "git-open",
-            "stars": 3467,
+            "stars": 3468,
             "topics": [
               "bitbucket",
               "git",
@@ -4280,11 +4280,11 @@
             "id": 130464961,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T07:35:47Z",
-            "open_issues": 563,
+            "last_commit": "2026-11-29T17:17:03Z",
+            "open_issues": 564,
             "owner": "sharkdp",
             "repo": "bat",
-            "stars": 61531,
+            "stars": 61612,
             "topics": [
               "cli",
               "command-line",
@@ -4314,7 +4314,7 @@
             "open_issues": 626,
             "owner": "aristocratos",
             "repo": "btop",
-            "stars": 35564,
+            "stars": 35578,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:18.242Z"
@@ -4331,11 +4331,11 @@
             "id": 2909429,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T19:03:37Z",
-            "open_issues": 107,
+            "last_commit": "2026-11-29T13:48:10Z",
+            "open_issues": 103,
             "owner": "nicolargo",
             "repo": "glances",
-            "stars": 34018,
+            "stars": 34019,
             "topics": [
               "monitoring",
               "multi-platform",
@@ -4365,7 +4365,7 @@
             "open_issues": 214,
             "owner": "ogham",
             "repo": "exa",
-            "stars": 24451,
+            "stars": 24452,
             "topics": [
               "command-line",
               "files",
@@ -4391,7 +4391,7 @@
             "open_issues": 449,
             "owner": "allinurl",
             "repo": "goaccess",
-            "stars": 21162,
+            "stars": 21165,
             "topics": [
               "analytics",
               "apache",
@@ -4433,7 +4433,7 @@
             "open_issues": 218,
             "owner": "lsd-rs",
             "repo": "lsd",
-            "stars": 16338,
+            "stars": 16351,
             "topics": [
               "color",
               "hacktoberfest",
@@ -4461,7 +4461,7 @@
             "open_issues": 67,
             "owner": "Xfennec",
             "repo": "progress",
-            "stars": 8856,
+            "stars": 8857,
             "topics": [
               "coreutils",
               "linux",
@@ -4520,7 +4520,7 @@
             "open_issues": 142,
             "owner": "traviscross",
             "repo": "mtr",
-            "stars": 3395,
+            "stars": 3401,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:18.242Z"
@@ -4562,7 +4562,7 @@
             "open_issues": 25,
             "owner": "nschloe",
             "repo": "tiptop",
-            "stars": 2137,
+            "stars": 2138,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:18.242Z"
@@ -4583,7 +4583,7 @@
             "open_issues": 26,
             "owner": "hectorm",
             "repo": "hblock",
-            "stars": 2016,
+            "stars": 2015,
             "topics": [
               "ad-blocker",
               "adblock",
@@ -4866,7 +4866,7 @@
             "open_issues": 1,
             "owner": "marshyski",
             "repo": "quick-secure",
-            "stars": 423,
+            "stars": 422,
             "topics": [
               "docker",
               "docker-security",
@@ -5057,10 +5057,10 @@
             "language": "Python",
             "license": "Unlicense",
             "last_commit": "2026-11-24T18:07:09Z",
-            "open_issues": 2797,
+            "open_issues": 2800,
             "owner": "yt-dlp",
             "repo": "yt-dlp",
-            "stars": 211379,
+            "stars": 211632,
             "topics": [
               "cli",
               "downloader",
@@ -5089,7 +5089,7 @@
             "open_issues": 1189,
             "owner": "aria2",
             "repo": "aria2",
-            "stars": 43647,
+            "stars": 43660,
             "topics": [
               "bittorrent",
               "cpp11",
@@ -5119,7 +5119,7 @@
             "open_issues": 371,
             "owner": "httpie",
             "repo": "cli",
-            "stars": 38766,
+            "stars": 38773,
             "topics": [
               "api",
               "api-client",
@@ -5161,7 +5161,7 @@
             "open_issues": 38,
             "owner": "ducaale",
             "repo": "xh",
-            "stars": 8259,
+            "stars": 8265,
             "topics": [
               "api-testing",
               "cli",
@@ -5491,10 +5491,10 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2026-11-02T07:08:10Z",
-            "open_issues": 473,
+            "open_issues": 477,
             "owner": "jqlang",
             "repo": "jq",
-            "stars": 36388,
+            "stars": 36485,
             "topics": [
               "jq"
             ]
@@ -5517,7 +5517,7 @@
             "open_issues": 12,
             "owner": "antonmedv",
             "repo": "fx",
-            "stars": 20722,
+            "stars": 20725,
             "topics": [
               "cli",
               "command-line",
@@ -5543,7 +5543,7 @@
             "open_issues": 354,
             "owner": "mikefarah",
             "repo": "yq",
-            "stars": 16384,
+            "stars": 16393,
             "topics": [
               "bash",
               "cli",
@@ -5577,10 +5577,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-28T06:48:55Z",
-            "open_issues": 681,
+            "open_issues": 684,
             "owner": "beetbox",
             "repo": "beets",
-            "stars": 15998,
+            "stars": 16000,
             "topics": [
               "cli",
               "hacktoberfest",
@@ -5608,7 +5608,7 @@
             "open_issues": 9,
             "owner": "saulpw",
             "repo": "visidata",
-            "stars": 9485,
+            "stars": 9489,
             "topics": [
               "cli",
               "csv",
@@ -5644,11 +5644,11 @@
             "id": 215404927,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T21:21:47Z",
-            "open_issues": 38,
+            "last_commit": "2026-11-29T21:57:44Z",
+            "open_issues": 21,
             "owner": "kellyjonbrazil",
             "repo": "jc",
-            "stars": 8711,
+            "stars": 8710,
             "topics": [
               "bash",
               "bash-scripting",
@@ -5686,7 +5686,7 @@
             "open_issues": 34,
             "owner": "TomWright",
             "repo": "dasel",
-            "stars": 8128,
+            "stars": 8141,
             "topics": [
               "cli",
               "config",
@@ -5940,7 +5940,7 @@
             "id": 13146848,
             "language": "Java",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-26T07:58:12Z",
+            "last_commit": "2026-11-29T10:52:55Z",
             "open_issues": 49,
             "owner": "torakiki",
             "repo": "sejda",
@@ -5961,7 +5961,7 @@
             "id": 435093073,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-28T17:25:30Z",
+            "last_commit": "2026-11-29T02:40:27Z",
             "open_issues": 6,
             "owner": "chapmanjacobd",
             "repo": "library",
@@ -6125,7 +6125,7 @@
             "open_issues": 332,
             "owner": "chubin",
             "repo": "wttr.in",
-            "stars": 30827,
+            "stars": 30830,
             "topics": [
               "ascii-art",
               "curl",
@@ -6181,7 +6181,7 @@
             "open_issues": 106,
             "owner": "klaudiosinani",
             "repo": "taskbook",
-            "stars": 9350,
+            "stars": 9349,
             "topics": [
               "board",
               "cli",
@@ -6208,7 +6208,7 @@
             "open_issues": 18,
             "owner": "schachmat",
             "repo": "wego",
-            "stars": 8574,
+            "stars": 8575,
             "topics": [
               "ascii-art",
               "ascii-table",
@@ -6238,7 +6238,7 @@
             "open_issues": 174,
             "owner": "jrnl-org",
             "repo": "jrnl",
-            "stars": 7365,
+            "stars": 7366,
             "topics": [
               "cli",
               "command-line",
@@ -6271,7 +6271,7 @@
             "open_issues": 32,
             "owner": "achannarasappa",
             "repo": "ticker",
-            "stars": 6274,
+            "stars": 6276,
             "topics": [
               "bitcoin",
               "crypto-trading",
@@ -6306,7 +6306,7 @@
             "id": 16309,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T10:42:20Z",
+            "last_commit": "2026-11-29T07:51:40Z",
             "open_issues": 42,
             "owner": "ledger",
             "repo": "ledger",
@@ -6368,7 +6368,7 @@
             "open_issues": 81,
             "owner": "mifi",
             "repo": "editly",
-            "stars": 5660,
+            "stars": 5661,
             "topics": [
               "animations",
               "cli",
@@ -6578,7 +6578,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2025-10-25T01:39:59Z",
-            "open_issues": 177,
+            "open_issues": 178,
             "owner": "insanum",
             "repo": "gcalcli",
             "stars": 3790,
@@ -6880,7 +6880,7 @@
             "open_issues": 5,
             "owner": "rafaelrinaldi",
             "repo": "hn-cli",
-            "stars": 465,
+            "stars": 464,
             "topics": [
               "cli",
               "hacker-news",
@@ -7497,7 +7497,7 @@
             "open_issues": 24,
             "owner": "alichtman",
             "repo": "shallow-backup",
-            "stars": 1339,
+            "stars": 1340,
             "topics": [
               "backup",
               "backup-script",
@@ -7642,11 +7642,11 @@
             "id": 6731432,
             "language": "Haskell",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T19:31:50Z",
-            "open_issues": 1055,
+            "last_commit": "2026-11-29T01:07:33Z",
+            "open_issues": 1053,
             "owner": "koalaman",
             "repo": "shellcheck",
-            "stars": 40398,
+            "stars": 40406,
             "topics": [
               "bash",
               "developer-tools",
@@ -7674,7 +7674,7 @@
             "open_issues": 51,
             "owner": "mvdan",
             "repo": "sh",
-            "stars": 9229,
+            "stars": 9228,
             "topics": [
               "bash",
               "beautify",
@@ -7707,7 +7707,7 @@
             "open_issues": 131,
             "owner": "bats-core",
             "repo": "bats-core",
-            "stars": 6376,
+            "stars": 6378,
             "topics": [
               "bash",
               "bats",
@@ -7733,7 +7733,7 @@
             "id": 122759875,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T17:17:23Z",
+            "last_commit": "2026-11-29T22:12:55Z",
             "open_issues": 78,
             "owner": "bash-lsp",
             "repo": "bash-language-server",
@@ -7803,7 +7803,7 @@
             "open_issues": 115,
             "owner": "shellspec",
             "repo": "shellspec",
-            "stars": 1408,
+            "stars": 1409,
             "topics": [
               "bash",
               "bdd",
@@ -8028,7 +8028,7 @@
             "id": 31851515,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-19T09:42:04Z",
+            "last_commit": "2026-11-29T17:12:19Z",
             "open_issues": 2,
             "owner": "jorgebucaran",
             "repo": "fishtape",
@@ -8184,7 +8184,7 @@
             "open_issues": 0,
             "owner": "jorgebucaran",
             "repo": "getopts.fish",
-            "stars": 236,
+            "stars": 235,
             "topics": [
               "cli-parser",
               "fish",
@@ -8375,7 +8375,7 @@
             "open_issues": 2,
             "owner": "Mosai",
             "repo": "workshop",
-            "stars": 87,
+            "stars": 86,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:18.242Z"
@@ -8586,7 +8586,7 @@
             "open_issues": 256,
             "owner": "jlevy",
             "repo": "the-art-of-command-line",
-            "stars": 162846,
+            "stars": 162856,
             "topics": [
               "bash",
               "documentation",
@@ -8614,7 +8614,7 @@
             "open_issues": 27,
             "owner": "Idnan",
             "repo": "bash-guide",
-            "stars": 12465,
+            "stars": 12464,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:18.242Z"
@@ -8643,7 +8643,7 @@
                 "open_issues": 5,
                 "owner": "agarrharr",
                 "repo": "awesome-cli-apps",
-                "stars": 20662,
+                "stars": 20667,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -8667,10 +8667,10 @@
                 "language": "Shell",
                 "license": "CC0-1.0",
                 "last_commit": "2024-07-26T15:27:31Z",
-                "open_issues": 158,
+                "open_issues": 159,
                 "owner": "k4m4",
                 "repo": "terminals-are-sexy",
-                "stars": 13167,
+                "stars": 13166,
                 "topics": [
                   "awesome-lists",
                   "cli-lovers",
@@ -8690,7 +8690,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:58:09.234Z",
+    "last_updated": "2026-11-29T23:21:33.074Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php.",
@@ -8702,7 +8702,7 @@
       "open_issues": 197,
       "owner": "alebcay",
       "repo": "awesome-shell",
-      "stars": 38040,
+      "stars": 38042,
       "topics": [
         "awesome",
         "awesome-list",
